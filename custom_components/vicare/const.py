@@ -1,6 +1,6 @@
 """Constants for Viessmann API."""
 
-DOMAIN = "viessmann_cn"
+DOMAIN = "vicare"
 CONF_USERNAME = "username"
 CONF_PASSWORD = "password"
 

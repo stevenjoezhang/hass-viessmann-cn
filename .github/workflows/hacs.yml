@@ -19,5 +19,3 @@ jobs:
         uses: hacs/action@main
         with:
           category: integration
-          # Brand registration is managed in home-assistant/brands.
-          ignore: brands

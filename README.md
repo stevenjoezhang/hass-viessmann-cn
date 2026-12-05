@@ -34,10 +34,10 @@
 git clone https://github.com/stevenjoezhang/hass-viessmann-cn
 ```
 
-然后，将其中的`custom_components/viessmann_cn`子目录复制进 Home Assistant 的数据目录。例如，数据目录是`~/hass`，那么执行以下命令：
+然后，将其中的`custom_components/vicare`子目录复制进 Home Assistant 的数据目录。例如，数据目录是`~/hass`，那么执行以下命令：
 
 ```sh
-cp -r hass-viessmann-cn/custom_components/viessmann_cn ~/hass/custom_components
+cp -r hass-viessmann-cn/custom_components/vicare ~/hass/custom_components
 ```
 
 ## 配置方式
@@ -77,4 +77,11 @@ cp -r hass-viessmann-cn/custom_components/viessmann_cn ~/hass/custom_components
 
 ## 升级说明
 
-集成域名已统一为 `viessmann_cn`，与安装目录一致，避免覆盖 Home Assistant 内置的 `vicare`。如果以前将本集成改名为 `vicare` 安装，请备份配置后移除旧集成，按本页路径重新安装并添加账户；原有自动化可能需要重新选择实体。
+集成继续使用原来的 `vicare` 标识，安装目录统一为 `custom_components/vicare`。
+原有 `vicare` 配置无需删除或重新添加账户。请勿同时保留两个安装目录。
+如果已经安装了临时使用 `viessmann_cn` 标识的版本，需要将该临时配置切回本集成；
+已有的原始 `vicare` 配置应予以保留。
+
+本集成沿用原设计，覆盖 Home Assistant 内置的 `vicare`，以接入中国区服务。
+品牌图片来自 [Home Assistant Brands 的 ViCare 资源](https://github.com/home-assistant/brands/tree/master/core_integrations/vicare)，
+随集成放在 `brand/` 目录中，支持 Home Assistant 2026.3 起的本地品牌图片加载。
