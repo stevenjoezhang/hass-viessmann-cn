@@ -1,5 +1,5 @@
 {
-  "domain": "vicare",
+  "domain": "viessmann_cn",
   "name": "Viessmann CN",
   "codeowners": [
     "@stevenjoezhang"
@@ -8,6 +8,6 @@
   "dependencies": [],
   "documentation": "https://github.com/stevenjoezhang/hass-viessmann-cn",
   "iot_class": "cloud_polling",
-  "requirements": ["aiohttp"],
-  "version": "1.0.0"
+  "version": "1.0.0",
+  "issue_tracker": "https://github.com/stevenjoezhang/hass-viessmann-cn/issues"
 }

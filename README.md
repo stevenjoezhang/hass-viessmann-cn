@@ -74,3 +74,7 @@ cp -r hass-viessmann-cn/custom_components/viessmann_cn ~/hass/custom_components
 本插件仅供研究学习使用。请您注意用电和用气安全，本插件作者不对由使用该插件产生的任何后果负责。
 
 [hacs]: https://my.home-assistant.io/redirect/hacs_repository/?owner=stevenjoezhang&repository=hass-viessmann-cn&category=integration
+
+## 升级说明
+
+集成域名已统一为 `viessmann_cn`，与安装目录一致，避免覆盖 Home Assistant 内置的 `vicare`。如果以前将本集成改名为 `vicare` 安装，请备份配置后移除旧集成，按本页路径重新安装并添加账户；原有自动化可能需要重新选择实体。
