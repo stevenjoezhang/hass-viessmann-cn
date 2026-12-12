@@ -2,9 +2,9 @@
 
 [![通过HACS添加集成](https://my.home-assistant.io/badges/hacs_repository.svg)][hacs]
 
-![](https://forthebadge.com/images/badges/made-with-python.svg)
-![](https://forthebadge.com/images/badges/powered-by-electricity.svg)
-![](https://forthebadge.com/images/badges/makes-people-smile.svg)
+![](https://cdn.jsdelivr.net/gh/andrewsbarbaro/for-the-badge@master/public/badges/made-with-python.svg)
+![](https://cdn.jsdelivr.net/gh/andrewsbarbaro/for-the-badge@master/public/badges/powered-by-electricity.svg)
+![](https://cdn.jsdelivr.net/gh/andrewsbarbaro/for-the-badge@master/public/badges/makes-people-smile.svg)
 
 * 本插件支持将菲斯曼（Viessmann）中国区智能壁炉设备自动接入 [Home Assistant](https://www.home-assistant.io)
 * 支持 Home Assistant 后台界面集成，无需编写 yaml 配置文件
